@@ -1,0 +1,20 @@
+{
+  "note": "The scripted awfulness behind sample/meeting.wav. Regenerate with `npm run sample`, which speaks it with Deepgram Aura-2. The fake Deepgram in test/ replays these same lines, so the demo works with or without an API key.",
+  "voice": { "chair": "thalia", "dev": "orion", "pm": "luna" },
+  "lines": [
+    { "voice": "chair", "text": "Okay. Can you hear me? Can everyone hear me now?" },
+    { "voice": "dev", "text": "Sorry, you're on mute. You're still on mute." },
+    { "voice": "chair", "text": "Right. Can everyone see my screen?" },
+    { "voice": "pm", "text": "You're breaking up a little, but keep going." },
+    { "voice": "chair", "text": "So on the roadmap item, let's park that for now." },
+    { "voice": "pm", "text": "Agreed. Let's put a pin in it and come back next week." },
+    { "voice": "dev", "text": "I do think there's some low hanging fruit in the migration." },
+    { "voice": "chair", "text": "Can you double click on that for me?" },
+    { "voice": "dev", "text": "Sure. I'll drop it in the chat after this." },
+    { "voice": "pm", "text": "Maybe we grab a quick sync tomorrow and circle back." },
+    { "voice": "chair", "text": "Let's take this offline. Any questions before we wrap?" },
+    { "voice": "pm", "text": "Sorry, go ahead. No, you go ahead." },
+    { "voice": "chair", "text": "We're running out of time, so I'll ping you both later." },
+    { "voice": "dev", "text": "Honestly, this could have been an email." }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "standup",
+  "name": "Daily Standup",
+  "order": 1,
+  "squares": [
+    {
+      "id": "blocker",
+      "term": "blocker",
+      "variants": ["blocked on", "i'm blocked", "any blockers", "unblock me"]
+    },
+    {
+      "id": "velocity",
+      "term": "velocity",
+      "variants": ["our velocity", "velocity is down", "team velocity"]
+    },
+    {
+      "id": "parking-lot",
+      "term": "parking lot",
+      "variants": ["park that", "add it to the parking lot", "take it to the parking lot"]
+    },
+    {
+      "id": "capacity",
+      "term": "capacity",
+      "variants": ["at capacity", "capacity for this sprint", "do we have capacity"]
+    },
+    {
+      "id": "this-sprint",
+      "term": "this sprint",
+      "variants": ["next sprint", "end of sprint", "sprint goal", "mid sprint"]
+    },
+    {
+      "id": "descoped",
+      "term": "descoped",
+      "variants": ["descope it", "cut the scope", "scope creep", "out of scope"]
+    },
+    {
+      "id": "sync-up",
+      "term": "sync up",
+      "variants": ["let's sync", "quick sync after", "sync offline"]
+    },
+    {
+      "id": "the-ticket",
+      "term": "the ticket",
+      "variants": ["open a ticket", "file a ticket", "which ticket", "on the ticket"]
+    },
+    {
+      "id": "story-points",
+      "term": "story points",
+      "variants": ["how many points", "point it", "pointing session", "it's a five"]
+    },
+    {
+      "id": "carry-over",
+      "term": "carry over",
+      "variants": ["carrying it over", "rolls over to next sprint", "carried over"]
+    },
+    {
+      "id": "groom-the-backlog",
+      "term": "groom the backlog",
+      "variants": ["backlog grooming", "backlog refinement", "clean up the backlog"]
+    },
+    {
+      "id": "definition-of-done",
+      "term": "definition of done",
+      "variants": ["is it done done", "done done", "what does done mean here"]
+    },
+    {
+      "id": "quick-win",
+      "term": "quick win",
+      "variants": ["easy win", "low hanging fruit", "some quick wins"]
+    },
+    {
+      "id": "tech-debt",
+      "term": "tech debt",
+      "variants": ["technical debt", "pay down the debt", "we'll clean it up later"]
+    },
+    {
+      "id": "happy-path",
+      "term": "happy path",
+      "variants": ["the happy path works", "only the happy path"]
+    },
+    {
+      "id": "edge-case",
+      "term": "edge case",
+      "variants": ["edge cases", "corner case", "that's an edge case"]
+    },
+    {
+      "id": "works-on-my-machine",
+      "term": "works on my machine",
+      "variants": ["it works locally", "works fine locally", "can't reproduce it"]
+    },
+    {
+      "id": "good-to-go",
+      "term": "good to go",
+      "variants": ["ready to ship", "green across the board", "all green"]
+    },
+    {
+      "id": "spike",
+      "term": "spike",
+      "variants": ["a spike on that", "time-boxed spike", "spike it out"]
+    },
+    {
+      "id": "refactor",
+      "term": "refactor",
+      "variants": ["refactoring it", "big refactor", "rewrite it"]
+    },
+    {
+      "id": "merge-conflict",
+      "term": "merge conflict",
+      "variants": ["conflicts on main", "rebase it", "resolve the conflicts"]
+    },
+    {
+      "id": "code-freeze",
+      "term": "code freeze",
+      "variants": ["we're in a freeze", "freeze starts", "release freeze"]
+    },
+    {
+      "id": "nice-to-have",
+      "term": "nice to have",
+      "variants": ["that's a nice-to-have", "not a must have", "stretch goal"]
+    },
+    {
+      "id": "no-updates",
+      "term": "no updates from me",
+      "variants": ["nothing from me", "same as yesterday", "pretty much what i said yesterday"]
+    }
+  ]
+}

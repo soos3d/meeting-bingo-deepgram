@@ -1,0 +1,127 @@
+{
+  "id": "allhands",
+  "name": "All-Hands",
+  "order": 2,
+  "squares": [
+    {
+      "id": "north-star",
+      "term": "north star",
+      "variants": ["our north star", "north star metric", "guiding star"]
+    },
+    {
+      "id": "headwinds",
+      "term": "headwinds",
+      "variants": ["macro headwinds", "facing headwinds", "some headwinds"]
+    },
+    {
+      "id": "tailwinds",
+      "term": "tailwinds",
+      "variants": ["real tailwinds", "tailwinds behind us"]
+    },
+    {
+      "id": "double-click",
+      "term": "double click",
+      "variants": ["double-click on that", "let me double click", "double clicking into"]
+    },
+    {
+      "id": "end-of-the-day",
+      "term": "at the end of the day",
+      "variants": ["when all is said and done", "at the end of it all"]
+    },
+    {
+      "id": "aligned",
+      "term": "we're aligned",
+      "variants": ["get aligned on", "alignment on this", "are we aligned", "fully aligned"]
+    },
+    {
+      "id": "the-journey",
+      "term": "the journey",
+      "variants": ["our journey", "this journey together", "early in the journey"]
+    },
+    {
+      "id": "lean-in",
+      "term": "lean in",
+      "variants": ["leaning in", "really lean into", "lean into that"]
+    },
+    {
+      "id": "at-scale",
+      "term": "at scale",
+      "variants": ["scale it up", "when we scale", "scaling this"]
+    },
+    {
+      "id": "moving-forward",
+      "term": "moving forward",
+      "variants": ["going forward", "as we move forward", "on a go forward basis"]
+    },
+    {
+      "id": "level-set",
+      "term": "level set",
+      "variants": ["let's level set", "level setting", "set the level"]
+    },
+    {
+      "id": "table-stakes",
+      "term": "table stakes",
+      "variants": ["that's table stakes", "just table stakes now"]
+    },
+    {
+      "id": "move-the-needle",
+      "term": "move the needle",
+      "variants": ["moves the needle", "needle moving", "really moved the needle"]
+    },
+    {
+      "id": "cross-functional",
+      "term": "cross functional",
+      "variants": ["cross-functionally", "across functions", "cross team"]
+    },
+    {
+      "id": "best-in-class",
+      "term": "best in class",
+      "variants": ["best-in-class", "world class", "gold standard"]
+    },
+    {
+      "id": "operationalize",
+      "term": "operationalize",
+      "variants": ["operationalizing this", "operationalize it"]
+    },
+    {
+      "id": "raise-the-bar",
+      "term": "raise the bar",
+      "variants": ["raising the bar", "high bar", "the bar is high"]
+    },
+    {
+      "id": "thought-leadership",
+      "term": "thought leadership",
+      "variants": ["thought leader", "thought leaders in the space"]
+    },
+    {
+      "id": "customer-obsessed",
+      "term": "customer obsessed",
+      "variants": ["customer obsession", "customer first", "start with the customer"]
+    },
+    {
+      "id": "dog-food",
+      "term": "eat our own dog food",
+      "variants": ["dogfooding", "dog food it", "drink our own champagne"]
+    },
+    {
+      "id": "all-hands-on-deck",
+      "term": "all hands on deck",
+      "variants": ["everyone pitching in", "all in on this"]
+    },
+    {
+      "id": "exciting-news",
+      "term": "exciting news",
+      "variants": ["excited to share", "really excited to announce", "some exciting updates"]
+    },
+    {
+      "id": "force-multiplier",
+      "term": "force multiplier",
+      "variants": ["a real force multiplier", "multiplier effect"]
+    },
+    {
+      "id": "step-back",
+      "term": "take a step back",
+      "variants": ["stepping back", "zoom out for a second", "at a high level"]
+    }
+  ]
+}
