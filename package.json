@@ -1,0 +1,30 @@
+{
+  "name": "meeting-bingo",
+  "version": "1.0.0",
+  "description": "A 5x5 bingo card of corporate jargon that fills itself in while you sit in a meeting. Powered by Deepgram Nova-3 keyterm prompting.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env --disable-warning=ExperimentalWarning server.ts",
+    "start": "node --disable-warning=ExperimentalWarning server.ts",
+    "demo": "node --env-file=.env --disable-warning=ExperimentalWarning server.ts --open-demo",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --test 'test/*.test.ts'",
+    "test:coverage": "node --disable-warning=ExperimentalWarning --test --experimental-test-coverage 'test/*.test.ts'",
+    "sample": "node --env-file=.env --disable-warning=ExperimentalWarning sample/record.ts",
+    "verify": "node --disable-warning=ExperimentalWarning test/verify-live.ts"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^5.7.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.3"
+  }
+}

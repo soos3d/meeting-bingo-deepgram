@@ -1,0 +1,127 @@
+{
+  "id": "remote",
+  "name": "Remote Meetings",
+  "order": 0,
+  "squares": [
+    {
+      "id": "on-mute",
+      "term": "you're on mute",
+      "variants": ["you are on mute", "still on mute", "i think you're muted", "your mic is off"]
+    },
+    {
+      "id": "can-you-hear-me",
+      "term": "can you hear me",
+      "variants": ["can everyone hear me", "am i coming through", "can you guys hear me"]
+    },
+    {
+      "id": "see-my-screen",
+      "term": "can everyone see my screen",
+      "variants": ["can you see my screen", "are you seeing my screen", "is my screen showing"]
+    },
+    {
+      "id": "breaking-up",
+      "term": "you're breaking up",
+      "variants": ["you are breaking up", "you're cutting out", "i lost you there"]
+    },
+    {
+      "id": "go-ahead",
+      "term": "sorry, go ahead",
+      "variants": ["no you go ahead", "sorry you go", "after you", "no no go ahead"]
+    },
+    {
+      "id": "drop-it-in-the-chat",
+      "term": "i'll drop it in the chat",
+      "variants": ["put it in the chat", "dropping it in the chat", "i'll post it in the chat", "link in the chat"]
+    },
+    {
+      "id": "take-this-offline",
+      "term": "let's take this offline",
+      "variants": ["take that offline", "we can take this offline", "discuss this offline"]
+    },
+    {
+      "id": "circle-back",
+      "term": "circle back",
+      "variants": ["circling back", "circle back around", "loop back", "come back around to"]
+    },
+    {
+      "id": "quick-sync",
+      "term": "quick sync",
+      "variants": ["quick call", "quick chat", "sync up on this", "grab fifteen minutes"]
+    },
+    {
+      "id": "touch-base",
+      "term": "touch base",
+      "variants": ["touching base", "touch base on that"]
+    },
+    {
+      "id": "park-that",
+      "term": "let's park that",
+      "variants": ["parking lot", "park it for now", "park this for a second"]
+    },
+    {
+      "id": "pin-in-it",
+      "term": "put a pin in it",
+      "variants": ["pin in that", "putting a pin in this", "pin that for now"]
+    },
+    {
+      "id": "low-hanging-fruit",
+      "term": "low hanging fruit",
+      "variants": ["the low-hanging fruit", "grab the easy wins"]
+    },
+    {
+      "id": "double-click",
+      "term": "double click on that",
+      "variants": ["double-click into that", "let's double click", "double clicking on this"]
+    },
+    {
+      "id": "ping-you",
+      "term": "i'll ping you",
+      "variants": ["ping me", "shoot me a ping", "i'll ping the team"]
+    },
+    {
+      "id": "make-sense",
+      "term": "does that make sense",
+      "variants": ["make sense to everyone", "is that making sense", "does everyone follow"]
+    },
+    {
+      "id": "could-have-been-an-email",
+      "term": "this could have been an email",
+      "variants": ["could've been an email", "should have been an email"]
+    },
+    {
+      "id": "running-out-of-time",
+      "term": "we're running out of time",
+      "variants": ["running low on time", "in the interest of time", "mindful of time", "conscious of time"]
+    },
+    {
+      "id": "give-people-a-minute",
+      "term": "let's give people a minute",
+      "variants": ["give folks a minute", "wait for a few more people", "let's give it another minute"]
+    },
+    {
+      "id": "bandwidth",
+      "term": "bandwidth",
+      "variants": ["the bandwidth for that", "bandwidth to take that on"]
+    },
+    {
+      "id": "loop-in",
+      "term": "loop in",
+      "variants": ["looping in", "loop them in", "keep me in the loop", "in the loop on this"]
+    },
+    {
+      "id": "multitasking",
+      "term": "sorry, i was multitasking",
+      "variants": ["i was on another call", "sorry i missed that", "could you repeat that"]
+    },
+    {
+      "id": "from-the-top",
+      "term": "let's take it from the top",
+      "variants": ["start from the top", "back up a second", "rewind a bit"]
+    },
+    {
+      "id": "any-questions",
+      "term": "any questions",
+      "variants": ["questions on that", "anything else", "any other business", "opening it up for questions"]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "pitch",
+  "name": "The Pitch",
+  "order": 3,
+  "squares": [
+    {
+      "id": "ten-x",
+      "term": "10x",
+      "variants": ["10 x", "ten x", "10x better", "ten times better"]
+    },
+    {
+      "id": "tam",
+      "term": "TAM",
+      "variants": ["t a m", "total addressable market", "the tam is"]
+    },
+    {
+      "id": "moat",
+      "term": "moat",
+      "variants": ["our moat", "the moat here", "moat around this"]
+    },
+    {
+      "id": "ai-native",
+      "term": "AI-native",
+      "variants": ["ai native", "a i native", "natively ai", "ai first"]
+    },
+    {
+      "id": "design-partner",
+      "term": "design partner",
+      "variants": ["design partners", "our first design partner", "early design partners"]
+    },
+    {
+      "id": "unlock",
+      "term": "unlock",
+      "variants": ["unlocks", "really unlocks", "the unlock here", "unlocking"]
+    },
+    {
+      "id": "category-defining",
+      "term": "category defining",
+      "variants": ["category-defining", "define the category", "create a new category", "category creation"]
+    },
+    {
+      "id": "unfair-advantage",
+      "term": "unfair advantage",
+      "variants": ["our unfair advantage", "structural advantage"]
+    },
+    {
+      "id": "product-led-growth",
+      "term": "product led growth",
+      "variants": ["product-led", "p l g", "bottoms up motion"]
+    },
+    {
+      "id": "go-to-market",
+      "term": "go to market",
+      "variants": ["go-to-market motion", "gtm", "our gtm"]
+    },
+    {
+      "id": "land-and-expand",
+      "term": "land and expand",
+      "variants": ["land then expand", "expansion revenue", "net revenue retention"]
+    },
+    {
+      "id": "network-effects",
+      "term": "network effects",
+      "variants": ["network effect", "gets better with every user", "viral loop"]
+    },
+    {
+      "id": "flywheel",
+      "term": "flywheel",
+      "variants": ["the flywheel", "our flywheel", "flywheel effect"]
+    },
+    {
+      "id": "hockey-stick",
+      "term": "hockey stick",
+      "variants": ["hockey stick growth", "the curve bends", "exponential curve"]
+    },
+    {
+      "id": "burn-rate",
+      "term": "burn rate",
+      "variants": ["our burn", "monthly burn", "burning through"]
+    },
+    {
+      "id": "runway",
+      "term": "runway",
+      "variants": ["months of runway", "extend the runway", "eighteen months of runway"]
+    },
+    {
+      "id": "seed-round",
+      "term": "seed round",
+      "variants": ["our seed", "raising a seed", "pre seed", "series a"]
+    },
+    {
+      "id": "conservative-estimate",
+      "term": "conservative estimate",
+      "variants": ["conservatively", "this is conservative", "on the conservative side"]
+    },
+    {
+      "id": "first-mover",
+      "term": "first mover",
+      "variants": ["first mover advantage", "we were first", "first to market"]
+    },
+    {
+      "id": "defensible",
+      "term": "defensible",
+      "variants": ["defensibility", "hard to copy", "not easily replicated"]
+    },
+    {
+      "id": "blue-ocean",
+      "term": "blue ocean",
+      "variants": ["greenfield", "untapped market", "nobody is doing this"]
+    },
+    {
+      "id": "pre-revenue",
+      "term": "pre revenue",
+      "variants": ["pre-revenue", "we're not monetizing yet", "monetization comes later"]
+    },
+    {
+      "id": "no-real-competitors",
+      "term": "no real competitors",
+      "variants": ["no direct competition", "our only competitor is", "the status quo is our competitor"]
+    },
+    {
+      "id": "disrupt",
+      "term": "disrupt",
+      "variants": ["disrupting", "disruptive", "disruption in this space"]
+    }
+  ]
+}

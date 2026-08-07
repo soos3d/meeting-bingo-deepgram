@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meeting Bingo</title>
+    <meta
+      name="description"
+      content="A 5x5 bingo card of corporate jargon that fills itself in while you sit in a meeting."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-mic" viewBox="0 0 24 24">
+        <path
+          d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z M19 11a7 7 0 0 1-14 0 M12 18v3 M8 21h8"
+        />
+      </symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24">
+        <rect x="6" y="6" width="12" height="12" rx="1.5" />
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.2-5.6-3.3-5.6 3.3 1.4-6.2L3 9.5l6.4-.6Z" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3v12 M7 11l5 5 5-5 M4 20h16" />
+      </symbol>
+      <symbol id="i-speak" viewBox="0 0 24 24">
+        <path d="M4 9v6h4l5 4V5L8 9H4Z M17 9.5a3.5 3.5 0 0 1 0 5 M19.5 7a7 7 0 0 1 0 10" />
+      </symbol>
+      <symbol id="i-quote" viewBox="0 0 24 24">
+        <path d="M9 7c-2.8 0-5 2.2-5 5v5h6v-6H6c0-1.7 1.3-3 3-3Zm11 0c-2.8 0-5 2.2-5 5v5h6v-6h-4c0-1.7 1.3-3 3-3Z" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#card">Skip to the bingo card</a>
+
+    <header class="topbar">
+      <div class="brand">
+        <h1>Meeting Bingo</h1>
+        <p class="tagline">Corporate jargon, transcribed live by Deepgram Nova&#8209;3.</p>
+      </div>
+
+      <div class="controls">
+        <div class="field">
+          <label for="deck-select">Deck</label>
+          <select id="deck-select" aria-describedby="deck-hint"></select>
+          <span id="deck-hint" class="sr-only">
+            Changing the deck deals a new card and stops listening.
+          </span>
+        </div>
+
+        <button id="listen" type="button" class="primary">
+          <svg class="icon" aria-hidden="true"><use href="#i-mic" /></svg>
+          <span id="listen-label">Listen</span>
+        </button>
+      </div>
+    </header>
+
+    <p id="status" class="status" role="status">
+      <span class="status-dot" data-state="idle" aria-hidden="true"></span>
+      <span id="status-text">Not listening. Nothing is being sent anywhere.</span>
+    </p>
+
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <main>
+      <div id="card" class="card" role="list" aria-label="Bingo card, 5 by 5"></div>
+
+      <section class="readout" aria-labelledby="receipt-heading">
+        <h2 id="receipt-heading" class="sr-only">Last stamped square</h2>
+        <p id="receipt" class="receipt" aria-live="polite">
+          <span class="receipt-empty">Receipts appear here — the actual sentence each square heard.</span>
+        </p>
+
+        <dl class="stats">
+          <div>
+            <dt>Elapsed</dt>
+            <dd id="stat-elapsed" class="tabular">0:00</dd>
+          </div>
+          <div>
+            <dt>Squares</dt>
+            <dd id="stat-squares" class="tabular">0</dd>
+          </div>
+          <div>
+            <dt>Top offender</dt>
+            <dd id="stat-offender">&mdash;</dd>
+          </div>
+        </dl>
+      </section>
+
+      <details class="custom">
+        <summary>Make your own deck</summary>
+        <p class="custom-hint">
+          Paste 24 phrases, one per line. They become the card and the keyterms sent to Nova&#8209;3.
+        </p>
+        <label class="sr-only" for="custom-phrases">Your 24 phrases, one per line</label>
+        <textarea
+          id="custom-phrases"
+          rows="8"
+          spellcheck="false"
+          placeholder="you're on mute&#10;let's take this offline&#10;circle back&#10;…"
+        ></textarea>
+        <p id="custom-count" class="custom-count tabular" aria-live="polite">0 of 24 phrases</p>
+        <button id="custom-apply" type="button">Deal this card</button>
+      </details>
+
+      <details class="custom">
+        <summary>Write a meeting for it to hear</summary>
+        <p class="custom-hint">
+          One line per speaker turn. Deepgram&#8217;s Aura&#8209;2 speaks it, Nova&#8209;3 hears it
+          back, and the card fills in from your own words. No microphone needed.
+        </p>
+        <label class="sr-only" for="speak-lines">Lines for the meeting, one per turn</label>
+        <textarea id="speak-lines" rows="6" spellcheck="false">
+Sorry, I think you're on mute.
+So on the roadmap item, let's park that for now.
+Agreed, let's put a pin in it and come back next week.
+There's some low hanging fruit in the migration though.
+Can you double click on that for me?</textarea>
+        <p id="speak-count" class="custom-count tabular" aria-live="polite">5 of 30 lines</p>
+        <button id="speak-play" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-speak" /></svg>
+          <span id="speak-label">Speak it and listen</span>
+        </button>
+      </details>
+
+      <label class="shadow-toggle">
+        <input type="checkbox" id="shadow-toggle" />
+        <span>
+          Run a second Nova&#8209;3 stream with no keyterms, to see what prompting was worth.
+          <span class="shadow-note">Doubles the audio you send.</span>
+        </span>
+      </label>
+    </main>
+
+    <div id="takeover" class="takeover" hidden>
+      <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+      <div class="takeover-panel" role="alertdialog" aria-labelledby="takeover-title" aria-modal="true">
+        <p id="takeover-title" class="takeover-title">Bingo</p>
+        <p id="takeover-line" class="takeover-line"></p>
+        <blockquote id="takeover-receipt" class="takeover-receipt"></blockquote>
+        <div class="takeover-actions">
+          <button id="download-card" type="button" class="primary">
+            <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+            Download share card
+          </button>
+          <button id="keep-going" type="button">Keep listening</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>
+        Audio streams from this tab to your own server, then to Deepgram. The API key never
+        reaches the browser.
+      </p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
